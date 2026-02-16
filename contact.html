@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 1: JS Basics</title>
+    <style>
+        body { font-family: sans-serif; text-align: center; padding: 50px; transition: 0.5s; }
+        button { padding: 10px 20px; font-size: 16px; cursor: pointer; }
+        #output { font-size: 24px; margin-top: 20px; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Interactive Color Switcher</h1>
+    <p>Concept: JavaScript Basics (Events & DOM)</p>
+    <button onclick="changeColor()">Change Color & Count</button>
+    <div id="output">Clicks: 0</div>
+    <script>
+        let count = 0;
+        const colors = ['#FFD700', '#FF6347', '#87CEEB', '#90EE90', '#DDA0DD'];
+        function changeColor() {
+            count++;
+            const randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.body.style.backgroundColor = randomColor;
+            document.getElementById('output').innerText = "Clicks: " + count;
+        }
+    </script>
+</body>
+</html>
